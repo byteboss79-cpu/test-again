@@ -1,0 +1,82 @@
+<body>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Captured: kasbah-collection.store</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&amp;display=swap">
+  <link rel="preconnect" href="https://fonts.googleapis.com/" crossorigin>
+
+  <script type="module" src="https://cdn.shopify.com/s/files/1/1001/4297/3227/files/index-CWUbPUlA.js?v=1779708609" crossorigin></script>
+  <link rel="stylesheet" href="https://cdn.shopify.com/s/files/1/1001/4297/3227/files/index-C2Ex7UUn.css?v=1779708608" crossorigin>
+
+  <script type="module">
+    if (window.self === window.top) {
+      let lastPath = "";
+      function getPageNameFromPath(path) {
+        const segments = path.split("/").filter(Boolean);
+        return segments[0] || null;
+      }
+      function trackPageView() {
+        const path = window.location.pathname;
+        if (path === lastPath) return;
+        lastPath = path;
+        const pageName = getPageNameFromPath(path) || "home";
+        const appId = "6a11997f556e0a738c697af0";
+        if (!appId) return;
+        fetch(`/api/app-logs/${appId}/log-user-in-app/${pageName}`, {
+          method: "POST"
+        }).catch(() => {});
+      }
+      const originalPushState = history.pushState.bind(history);
+      history.pushState = function (...args) {
+        originalPushState(...args);
+        trackPageView();
+      };
+      const originalReplaceState = history.replaceState.bind(history);
+      history.replaceState = function (...args) {
+        originalReplaceState(...args);
+        trackPageView();
+      };
+      window.addEventListener("popstate", trackPageView);
+      trackPageView();
+    }
+  </script>
+
+  <meta name="description" content="Captured: kasbah-collection.store manages 1 data type including products. Helps you organize, track, and share your work in 1 place for teams and solo users.">
+  <meta property="og:title" content="Captured: kasbah-collection.store">
+  <meta property="og:description" content="Captured: kasbah-collection.store manages 1 data type including products. Helps you organize, track, and share your work in 1 place for teams and solo users.">
+  <meta property="og:image" content="https://cdn.shopify.com/s/files/1/1001/4297/3227/files/f036bf27ae17cca6eb4f1f82e4ca272e.jpg?v=1779708643">
+  <meta property="og:url" content="https://captured-kasbah-collectionstore-8c697af0.base44.app">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Captured: kasbah-collection.store">
+  <meta name="twitter:title" content="Captured: kasbah-collection.store">
+  <meta name="twitter:description" content="Captured: kasbah-collection.store manages 1 data type including products. Helps you organize, track, and share your work in 1 place for teams and solo users.">
+  <meta name="twitter:image" content="https://assets.myxpage.shop/images/hosting/a1c57cdd-e7be-45de-8c01-656c545bf8e7/f036bf27ae17cca6eb4f1f82e4ca272e.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://captured-kasbah-collectionstore-8c697af0.base44.app">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Captured: kasbah-collection.store">
+  <link rel="canonical" href="index.html">
+
+  <script type="application/ld+json" data-seo-source="builder">{"name":"Captured: kasbah-collection.store","@context":"https://schema.org","@type":"WebSite","url":"https://captured-kasbah-collectionstore-8c697af0.base44.app"}</script>
+  <script type="application/ld+json" data-seo-source="builder">{"name":"Captured: kasbah-collection.store","logo":"https://assets.myxpage.shop/images/hosting/a1c57cdd-e7be-45de-8c01-656c545bf8e7/f036bf27ae17cca6eb4f1f82e4ca272e.jpg","@context":"https://schema.org","@type":"Organization","url":"https://captured-kasbah-collectionstore-8c697af0.base44.app"}</script>
+
+  <script async="true" data-app-id="6a11997f556e0a738c697af0" data-platform-url="https://app.base44.com" src="https://cdn.shopify.com/s/files/1/1001/4297/3227/files/badge.js?v=1779708812"></script>
+
+  <div id="root">
+    <div id="seo-snapshot" data-seo-source="builder" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">
+      <h1>Captured: kasbah-collection.store</h1>
+      <p>Captured: kasbah-collection.store manages 1 data type including products. Helps you organize, track, and share your work in 1 place for teams and solo users.</p>
+      <nav aria-label="Pages">
+        <h2>Pages</h2>
+        <ul>
+          <li><a href="Login.html">Login</a></li>
+          <li><a href="Register.html">Register</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</body>
